@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "“M&A 미공개정보로 200억 챙겼다”…주가조작 합동대응단, 상장사·PEF 임원 압수수색",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208818"
+      "title": "신보, 내년 인프라 보증 3.5조 ‘역대 최대’",
+      "url": "https://n.news.naver.com/mnews/article/021/0002837357"
     },
     {
-      "title": "차기 하나은행장에 강성묵…카드 대표에 오정택(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016477373"
+      "title": "디지털자산법 공청회, 안도한 금융위 [현장클릭]",
+      "url": "https://n.news.naver.com/mnews/article/014/0005614046"
     },
     {
-      "title": "11월 소비자 물가 2.7%로 둔화…장바구니 부담은 여전(종합2보)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005850812"
+      "title": "앤트로픽이 울린 경종…암호화 업계 위기 직면하나",
+      "url": "https://n.news.naver.com/mnews/article/001/0016477927"
     },
     {
-      "title": "탄소 포집·제거 실적, 배출권 시장서 쓴다…정부, 인정 기준 마련",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419065"
+      "title": "소상공인 5곳 중 1곳 “폐업 고민”",
+      "url": "https://n.news.naver.com/mnews/article/087/0001235390"
     },
     {
-      "title": "신세계 이어 롯데까지 화려한 미디어파사드…백화점 ‘외벽 경쟁’ 왜?",
-      "url": "https://n.news.naver.com/mnews/article/056/0012305358"
+      "title": "\"젊어진다고 해서 챙겨 먹었는데…\" 믿었던 알약의 배신",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361488"
     },
     {
-      "title": "한은 \"AI 호황에 韓 잠재성장률 2.4%\"...26년 만에 첫 반등",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274752"
+      "title": "차기 하나은행장 후보 강성묵 내정",
+      "url": "https://n.news.naver.com/mnews/article/022/0004180046"
     },
     {
-      "title": "증안펀드 투자관리위원장에 강면욱 전 국민연금 CIO",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062327"
+      "title": "통합 대한항공, '동맹' 델타와 美노선 하루 최대 28회 띄운다…\"'태평양 협력 강화\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014360183"
     },
     {
-      "title": "암참, '비즈니스 얼라이언스 어워즈' 개최…현대차·대한항공 등 수상",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418856"
+      "title": "SK하이닉스, 미국·일본·대만에 거점 AI R&D센터 신설 속내는?",
+      "url": "https://n.news.naver.com/mnews/article/243/0000106681"
     },
     {
-      "title": "국산 전기차 배터리 리스 2년간 허용…핵심부품도 생산세액공제",
-      "url": "https://n.news.naver.com/mnews/article/003/0014357586"
+      "title": "현대차, 울산 전기차 공장 준공식...30년 만의 신공장",
+      "url": "https://n.news.naver.com/mnews/article/052/0002441805"
     },
     {
-      "title": "'집값 띄우기' 허위거래 직격한 李대통령…\"과태료 '거래액의 몇 %'로\"",
-      "url": "https://n.news.naver.com/mnews/article/586/0000143470"
+      "title": "신유열 사장, 7억 규모 롯데지주 주식 추가 매입",
+      "url": "https://n.news.naver.com/mnews/article/629/0000558276"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5348.86,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 732.2,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24630.58,
-      "change": -169.47,
-      "change_pct": -0.68
+      "value": 24733.64,
+      "change": 44.63,
+      "change_pct": 0.18
     },
     "usdkrw": {
-      "value": 1325.8,
-      "change": 1.82,
-      "change_pct": 0.14
+      "value": 1318.45,
+      "change": -9.03,
+      "change_pct": -0.68
     }
   },
   "gold": {
-    "price_usd": 3672.6,
-    "price_krw": 4869133,
-    "change": 44.9,
-    "change_pct": 1.24
+    "price_usd": 3773.5,
+    "price_krw": 4975171,
+    "change": 94.0,
+    "change_pct": 2.55
   },
-  "updated": "2026-12-03 01:34",
+  "updated": "2026-12-04 05:51",
   "error": null
 }
