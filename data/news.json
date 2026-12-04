@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "신보, 내년 인프라 보증 3.5조 ‘역대 최대’",
-      "url": "https://n.news.naver.com/mnews/article/021/0002837357"
+      "title": "공정위, 스포츠레저 대리점 '갑질' 차단…표준계약서 제정",
+      "url": "https://n.news.naver.com/mnews/article/422/0000932900"
     },
     {
-      "title": "디지털자산법 공청회, 안도한 금융위 [현장클릭]",
-      "url": "https://n.news.naver.com/mnews/article/014/0005614046"
+      "title": "오픈AI·구글 등 “AI위협…암호체계 전면 개편 필요”",
+      "url": "https://n.news.naver.com/mnews/article/056/0012306485"
     },
     {
-      "title": "앤트로픽이 울린 경종…암호화 업계 위기 직면하나",
-      "url": "https://n.news.naver.com/mnews/article/001/0016477927"
+      "title": "안정 택한 CJ, 계열사 CEO 전원 유임…제일제당 사업부만 소폭 인사",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852222"
     },
     {
-      "title": "소상공인 5곳 중 1곳 “폐업 고민”",
-      "url": "https://n.news.naver.com/mnews/article/087/0001235390"
+      "title": "호반 프리미엄 ‘에디션 위례’… 중대형·고품격 비밀 열린다",
+      "url": "https://n.news.naver.com/mnews/article/081/0003705948"
     },
     {
-      "title": "\"젊어진다고 해서 챙겨 먹었는데…\" 믿었던 알약의 배신",
-      "url": "https://n.news.naver.com/mnews/article/015/0005361488"
+      "title": "OECD도 韓 잠재성장률 반등 전망…올해 2.1%→2028년 2.3%",
+      "url": "https://n.news.naver.com/mnews/article/003/0014364868"
     },
     {
-      "title": "차기 하나은행장 후보 강성묵 내정",
-      "url": "https://n.news.naver.com/mnews/article/022/0004180046"
+      "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362095"
     },
     {
-      "title": "통합 대한항공, '동맹' 델타와 美노선 하루 최대 28회 띄운다…\"'태평양 협력 강화\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014360183"
+      "title": "‘오픈AI’ 쇼크에…코스피 5%대 급락 5200선 마감",
+      "url": "https://n.news.naver.com/mnews/article/020/0003767472"
     },
     {
-      "title": "SK하이닉스, 미국·일본·대만에 거점 AI R&D센터 신설 속내는?",
-      "url": "https://n.news.naver.com/mnews/article/243/0000106681"
+      "title": "네이버와 결합 난항에 사의…두나무 김형년의 선택",
+      "url": "https://n.news.naver.com/mnews/article/586/0000143617"
     },
     {
-      "title": "현대차, 울산 전기차 공장 준공식...30년 만의 신공장",
-      "url": "https://n.news.naver.com/mnews/article/052/0002441805"
+      "title": "LG이노텍, 佛 아이데미아에 차세대 스마트 IC 기판 공급",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361592"
     },
     {
-      "title": "신유열 사장, 7억 규모 롯데지주 주식 추가 매입",
-      "url": "https://n.news.naver.com/mnews/article/629/0000558276"
+      "title": "하나생명·하나저축銀 CEO 연임 … 임추위 \"조직·사업 안정성 고려\"",
+      "url": "https://n.news.naver.com/mnews/article/009/0005773590"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5348.86,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5241.55,
+      "change": -276.72,
+      "change_pct": -5.01
     },
     "kosdaq": {
-      "value": 732.2,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 711.39,
+      "change": -44.74,
+      "change_pct": -5.92
     },
     "nasdaq": {
-      "value": 24733.64,
-      "change": 44.63,
-      "change_pct": 0.18
+      "value": 24773.02,
+      "change": 84.01,
+      "change_pct": 0.34
     },
     "usdkrw": {
-      "value": 1318.45,
-      "change": -9.03,
-      "change_pct": -0.68
+      "value": 1322.04,
+      "change": -3.54,
+      "change_pct": -0.27
     }
   },
   "gold": {
-    "price_usd": 3773.5,
-    "price_krw": 4975171,
-    "change": 94.0,
-    "change_pct": 2.55
+    "price_usd": 3665.9,
+    "price_krw": 4846466,
+    "change": -105.0,
+    "change_pct": -2.78
   },
-  "updated": "2026-12-04 05:51",
+  "updated": "2026-12-04 19:30",
   "error": null
 }
