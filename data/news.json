@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482299"
+      "title": "드론 탐지부터 레이저 요격까지…한화, 통합 방어체계 공개",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448468"
     },
     {
-      "title": "공모시장 한파에도 마더스제약 등 4곳 청약[공모주달력]",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053297"
+      "title": "호주 계열사 거쳐 영풍 의결권 봉쇄…공정위 판단 주목[영풍·MBK-고려아연 경영권분쟁 새국면]",
+      "url": "https://n.news.naver.com/mnews/article/030/0003493748"
     },
     {
-      "title": "美 증시 '23시간 거래' 시대 열린다…서학개미 '얇은 호가창' 주의",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328742"
+      "title": "\"코인 100% 다 팔았다\"...'부자 아빠' 손 털더니 '경고'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001275222"
     },
     {
-      "title": "코스피 '9000→5000' 추락하는 동안…개미들 돈 몰린 곳 봤더니",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275135"
+      "title": "제주항공, 올해 항공기 7대 도입 완료…“내년 8대 구매 도입 계획”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002733356"
     },
     {
-      "title": "\"부동산보다 주식\"…금융자산 10억 이상 부자들의 선택",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275145"
+      "title": "세계 100대 방산 매출 사상 최고 기록…한화 20위",
+      "url": "https://n.news.naver.com/mnews/article/001/0016483665"
     },
     {
-      "title": "“로보택시 상용화, 車·기술·플랫폼·운송 원팀 이루는 ‘한국형 모델’ 구축해야”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002733082"
+      "title": "한 달 만에 반토막…'비트코인 4만달러 붕괴' 공포 덮쳤다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362373"
     },
     {
-      "title": "AI발 칩플레이션에 내구재 물가 5.3%↑…컴퓨터 25.1%↑·태블릿PC 등 24.3%↑",
-      "url": "https://n.news.naver.com/mnews/article/082/0001410501"
+      "title": "\"코인 수익 실현하면 2배로 포인트를\"…빗썸, '익절 더블업' 이벤트 진행",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615144"
     },
     {
-      "title": "\"집에서 떠나는 미식여행\" 현대그린푸드, 간편식 43종 할인 행사",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365818"
+      "title": "한화금융, 아부다비금융주간 2년 연속 참가…디지털 금융 협력 확대",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690042"
     },
     {
-      "title": "개미들 기대하는 증안펀드…금융당국의 깊어진 고민",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275133"
+      "title": "에이비엘바이오 '라지스토미그', FDA 패스트트랙 지정",
+      "url": "https://n.news.naver.com/mnews/article/001/0016483245"
     },
     {
-      "title": "상용직 가구 ‘쓸 돈’ 처음으로 줄었다…번 돈 24% 세금·이자·보험료 등으로 빠져나가",
-      "url": "https://n.news.naver.com/mnews/article/082/0001410503"
+      "title": "자본시장대전환위, 첫 공식 행보 “다올證 인수, 일반주주 보호 미흡”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421106"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01
+      "value": 5241.57,
+      "change": 0.02,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92
+      "value": 712.53,
+      "change": 1.14,
+      "change_pct": 0.16
     },
     "nasdaq": {
       "value": 24186.78,
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.7,
-      "change": 6.31,
-      "change_pct": 0.48
+      "value": 1315.44,
+      "change": -0.95,
+      "change_pct": -0.07
     }
   },
   "gold": {
-    "price_usd": 3783.3,
-    "price_krw": 5004170,
-    "change": 12.4,
-    "change_pct": 0.33
+    "price_usd": 3796.5,
+    "price_krw": 4994067,
+    "change": 13.2,
+    "change_pct": 0.35
   },
-  "updated": "2026-12-06 11:03",
+  "updated": "2026-12-07 11:14",
   "error": null
 }
