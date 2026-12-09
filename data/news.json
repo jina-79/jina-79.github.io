@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "최태원 만난 추경호 대구시장 \"대구에 투자해달라\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016486590"
+      "title": "북악산 자락 노후주거지, 885가구 숲세권 단지로 재탄생",
+      "url": "https://n.news.naver.com/mnews/article/277/0005854036"
     },
     {
-      "title": "비트코인 급락에 거래대금 2.3배…김치프리미엄 급등",
-      "url": "https://n.news.naver.com/mnews/article/374/0000548106"
+      "title": "대기업 17곳·딥테크 스타트업 77곳 협업…투자·공급계약 성과",
+      "url": "https://n.news.naver.com/mnews/article/001/0016488307"
     },
     {
-      "title": "팬 소통 플랫폼 디어유, 뉴욕에 ‘버블하우스’…앱 속 팬심 오프라인으로",
-      "url": "https://n.news.naver.com/mnews/article/020/0003768188"
+      "title": "한화오션, 3.2조원 규모 LNG선 10척 수주… 상선 단일 최대 규모",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690961"
     },
     {
-      "title": "고려아연 최윤범 \"핵심광물은 경제안보 전략자산\"",
-      "url": "https://n.news.naver.com/mnews/article/374/0000548218"
+      "title": "삼성전자, 19조 쏟아붓는 ‘AI 냉각’…어떤 종목이 뜰까",
+      "url": "https://n.news.naver.com/mnews/article/015/0005363625"
     },
     {
-      "title": "KDI “소비 회복세 둔화되고 20대 고용 악화”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210159"
+      "title": "3분기 명목GDP 29.7% 껑충…47년만 최고",
+      "url": "https://n.news.naver.com/mnews/article/029/0003063534"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275424"
+      "title": "경총 \"수십년 전 퇴직자 업무상 질병까지 산재 공시…왜곡 우려\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016488408"
     },
     {
-      "title": "삼양식품, 美 크로거와 ‘불닭 히트롤’ 출시…소스 활용 영역 확대",
-      "url": "https://n.news.naver.com/mnews/article/021/0002838570"
+      "title": "비트코인 급락에 저가매수세 유입… 국내 하루 거래대금 2.3배로 급증",
+      "url": "https://n.news.naver.com/mnews/article/021/0002838490"
     },
     {
-      "title": "황상연 한미약품 대표, 연말까지 자진 사임…9개월 만에 퇴진",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451918"
+      "title": "무신사, 올리브영에 내용증명…\"브랜드 입점 자율성 보장해야\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005853981"
     },
     {
-      "title": "반도체가 이끈 경상수지 대기록…사상 첫 연간 5000억 달러 눈앞",
-      "url": "https://n.news.naver.com/mnews/article/469/0000970099"
+      "title": "문혁수 LG이노텍 사장, 해동기술상 수상... 글로벌 경쟁력 향상 공로 인정",
+      "url": "https://n.news.naver.com/mnews/article/014/0005616592"
     },
     {
-      "title": "은행연합회, 은행권 공동 ATM 설치 4→8곳 확대",
-      "url": "https://n.news.naver.com/mnews/article/001/0016486954"
+      "title": "중기중앙회·법제처, 제도 개선 간담회서 中企 불합리 법령 논의",
+      "url": "https://n.news.naver.com/mnews/article/001/0016489004"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5328.41,
-      "change": 104.47,
-      "change_pct": 2.0
+      "value": 5268.98,
+      "change": -59.43,
+      "change_pct": -1.12
     },
     "kosdaq": {
-      "value": 729.53,
-      "change": 22.26,
-      "change_pct": 3.15
+      "value": 726.01,
+      "change": -3.52,
+      "change_pct": -0.48
     },
     "nasdaq": {
-      "value": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49
+      "value": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84
     },
     "usdkrw": {
-      "value": 1321.84,
-      "change": 5.93,
-      "change_pct": 0.45
+      "value": 1318.04,
+      "change": 6.33,
+      "change_pct": 0.48
     }
   },
   "gold": {
-    "price_usd": 3809.3,
-    "price_krw": 5035285,
-    "change": 24.5,
-    "change_pct": 0.65
+    "price_usd": 3797.8,
+    "price_krw": 5005652,
+    "change": 0.7,
+    "change_pct": 0.02
   },
-  "updated": "2026-12-08 15:58",
+  "updated": "2026-12-09 14:19",
   "error": null
 }
