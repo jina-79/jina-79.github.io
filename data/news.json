@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "'약한 고리' 전자금융·온투업 해킹에 60억 무단이체 피해",
-      "url": "https://n.news.naver.com/mnews/article/079/0004219001"
+      "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
+      "url": "https://n.news.naver.com/mnews/article/008/0005454217"
     },
     {
-      "title": "공정위, ‘대리점법 위반 혐의’ 아디다스코리아 과징금 2.5억",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210747"
+      "title": "코스피 장 초반 4%대 급락에 매도 사이드카 발동",
+      "url": "https://n.news.naver.com/mnews/article/005/0001890649"
     },
     {
-      "title": "한화오션, 4724억 규모 '바다 위 LNG 터미널' 1척 수주",
-      "url": "https://n.news.naver.com/mnews/article/003/0014374789"
+      "title": "‘갑질 논란’ DL에 쏟아진 제보…“회장 일가 사적 업무에 직원 동원”",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769170"
     },
     {
-      "title": "국민성장펀드, 내년 40조 원 공급…AI 보안·로봇·핵심광물 투자 확대",
-      "url": "https://n.news.naver.com/mnews/article/079/0004218914"
+      "title": "고려아연, 조달청과 핵심광물 민관공동 비축 ‘맞손’",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691668"
     },
     {
-      "title": "비트코인 ETF, 41일 만에 사흘 연속 순유입…코인 투심 살아나나",
-      "url": "https://n.news.naver.com/mnews/article/421/0009338380"
+      "title": "한국투자금융지주, 카디프생명 인수 계약 체결…금융투자 역량·보험사업 결합",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735919"
     },
     {
-      "title": "정부 \"북극항로, 연료비 21% 절감…9천TEU급 선박 운항 가능\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016492323"
+      "title": "달러-원 환율, 미 금리인상에도 소폭 상승…1321원 20전",
+      "url": "https://n.news.naver.com/mnews/article/374/0000548725"
     },
     {
-      "title": "한·체코 \"두코바니 원전 차질없이 추진\"…3국 시장 진출·1조원대 협력 맞손",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854466"
+      "title": "유니클로, 국내 매출 첫 2조원 돌파…영업익 전년比 71.4%↑",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083323"
     },
     {
-      "title": "한은 \"美 긴축 기조 당분간 지속…각별한 경계감 갖고 점검\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005453422"
+      "title": "블랙록 \"韓 신흥국 증시, 외국인 자금유입 2가지 조건 이미 갖춰\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855344"
     },
     {
-      "title": "AMRO, 내년 韓 성장률 4.0%... \"AI 반도체가 견인\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005617339"
+      "title": "외국인 증권자금 20조 순유출…자금 이탈 10개월째 이어져",
+      "url": "https://n.news.naver.com/mnews/article/417/0001167618"
     },
     {
-      "title": "정용진, 이마트 주주환원 강화… 최저배당 20% 올리고 분기배당 도입",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210800"
+      "title": "조원태 회장 \"통합 대한항공, 세계 어느 항공사와 견줘도 뒤처지지 않을 것\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423621"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1320.98,
-      "change": 3.72,
-      "change_pct": 0.28
+      "value": 1324.63,
+      "change": 7.53,
+      "change_pct": 0.57
     }
   },
   "gold": {
-    "price_usd": 3793.3,
-    "price_krw": 5010873,
-    "change": -8.5,
-    "change_pct": -0.22
+    "price_usd": 3748.1,
+    "price_krw": 4964845,
+    "change": 2.3,
+    "change_pct": 0.06
   },
-  "updated": "2026-12-10 18:11",
+  "updated": "2026-12-11 19:46",
   "error": null
 }
