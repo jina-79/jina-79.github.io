@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "\"이대로 연말까지 버텨야 하나\"…코스피 5% 급락, 다음 주가 고비",
-      "url": "https://n.news.naver.com/mnews/article/008/0005454217"
+      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015000"
     },
     {
-      "title": "코스피 장 초반 4%대 급락에 매도 사이드카 발동",
-      "url": "https://n.news.naver.com/mnews/article/005/0001890649"
+      "title": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비",
+      "url": "https://n.news.naver.com/mnews/article/092/0002449288"
     },
     {
-      "title": "‘갑질 논란’ DL에 쏟아진 제보…“회장 일가 사적 업무에 직원 동원”",
-      "url": "https://n.news.naver.com/mnews/article/020/0003769170"
+      "title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
+      "url": "https://n.news.naver.com/mnews/article/008/0005454361"
     },
     {
-      "title": "고려아연, 조달청과 핵심광물 민관공동 비축 ‘맞손’",
-      "url": "https://n.news.naver.com/mnews/article/011/0004691668"
+      "title": "미 국적포기 이어 중동파병까지…이재용 장남 이지호, UAE 복무 자원",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488404"
     },
     {
-      "title": "한국투자금융지주, 카디프생명 인수 계약 체결…금융투자 역량·보험사업 결합",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735919"
+      "title": "‘일자리 양극화’ 대기업 신규채용 10.3% 증가…영세업체는 역대 최소",
+      "url": "https://n.news.naver.com/mnews/article/022/0004182512"
     },
     {
-      "title": "달러-원 환율, 미 금리인상에도 소폭 상승…1321원 20전",
-      "url": "https://n.news.naver.com/mnews/article/374/0000548725"
+      "title": "남양주시, 안전 확보한 수소 생산·공급·활용 체계 구축",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424131"
     },
     {
-      "title": "유니클로, 국내 매출 첫 2조원 돌파…영업익 전년比 71.4%↑",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083323"
+      "title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211199"
     },
     {
-      "title": "블랙록 \"韓 신흥국 증시, 외국인 자금유입 2가지 조건 이미 갖춰\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855344"
+      "title": "태광산업 \"시황 변화·조건 이견으로 케이조선 인수 철회\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014378910"
     },
     {
-      "title": "외국인 증권자금 20조 순유출…자금 이탈 10개월째 이어져",
-      "url": "https://n.news.naver.com/mnews/article/417/0001167618"
+      "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691839"
     },
     {
-      "title": "조원태 회장 \"통합 대한항공, 세계 어느 항공사와 견줘도 뒤처지지 않을 것\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006423621"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/214/0001541665"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1324.63,
-      "change": 7.53,
-      "change_pct": 0.57
+      "value": 1323.7,
+      "change": -2.21,
+      "change_pct": -0.17
     }
   },
   "gold": {
-    "price_usd": 3748.1,
-    "price_krw": 4964845,
-    "change": 2.3,
-    "change_pct": 0.06
+    "price_usd": 3743.7,
+    "price_krw": 4955535,
+    "change": -2.1,
+    "change_pct": -0.06
   },
-  "updated": "2026-12-11 19:46",
+  "updated": "2026-12-12 19:52",
   "error": null
 }
