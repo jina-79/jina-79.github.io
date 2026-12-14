@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "500대 기업 3곳 중 2곳 '내년 투자 못 정했다'…수립 비중 역대 최저",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496299"
+      "title": "‘전기차 200만대 생산’ 현대차·기아, 정부와 원팀…국산 생태계 조성 드라이브",
+      "url": "https://n.news.naver.com/mnews/article/016/0002736599"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935788"
+      "title": "삼성 반도체, 스마트글래스 반입 제한 강화…“보안장치 마련 후 허용”",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855929"
     },
     {
-      "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777248"
+      "title": "건대입구 22년 지킨 '만남의 장소' 엔제리너스 문 닫았다",
+      "url": "https://n.news.naver.com/mnews/article/003/0014382493"
     },
     {
-      "title": "농협금융 차기 회장 후보 3명 압축…금감원 인사 포함에 ‘이해충돌’ 우려",
-      "url": "https://n.news.naver.com/mnews/article/119/0003165832"
+      "title": "‘오너 3세’ 정경선, 입사 3년 만 현대해상 사장 선임",
+      "url": "https://n.news.naver.com/mnews/article/081/0003708786"
     },
     {
-      "title": "삼성전자, CES 2027서 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
-      "url": "https://n.news.naver.com/mnews/article/079/0004219651"
+      "title": "삼성전자, AI 반도체 공략… SK하이닉스 맹추격",
+      "url": "https://n.news.naver.com/mnews/article/022/0004182779"
     },
     {
-      "title": "국산 승용차 판매 급감에 꺾인 소비 회복세…3분기 실질 소매판매 역성장",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618237"
+      "title": "공정위, DL이앤씨 등 건설사 9곳 입찰 담합 현장조사 착수",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769623"
     },
     {
-      "title": "강원 인제·충북 괴산…농식품부, 농촌공간정비사업 대상 14곳 선정",
-      "url": "https://n.news.naver.com/mnews/article/029/0003064185"
+      "title": "코스피, 장 초반 2% 올라 '5100선' 회복⋯반도체株 강세",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083593"
     },
     {
-      "title": "현대차·기아 올해 인도서 사상 첫 90만대 판매 돌파",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424491"
+      "title": "우리금융, 생산적·포용금융 올해 목표 149% 달성",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855946"
     },
     {
-      "title": "국토장관 \"서울 주택시장 안정 판단 이르다\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446011"
+      "title": "이소영 장관, 소상공인 송년의 밤 참석…\"지원 아끼지 않을 것\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016498472"
     },
     {
-      "title": "기업형 임대주택 속도 못내는 까닭",
-      "url": "https://n.news.naver.com/mnews/article/015/0005365104"
+      "title": "“편의점 장보기 일상됐다”…GS25 신선특화 매출 1조 돌파",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692498"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1326.83,
+      "change": 0.92,
+      "change_pct": 0.07
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3712.6,
+    "price_krw": 4925989,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 17:59",
+  "updated": "2026-12-14 18:20",
   "error": null
 }
