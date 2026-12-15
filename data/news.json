@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "‘전기차 200만대 생산’ 현대차·기아, 정부와 원팀…국산 생태계 조성 드라이브",
-      "url": "https://n.news.naver.com/mnews/article/016/0002736599"
+      "title": "SK하이닉스 \"메모리가 곧 AI 성능\"…'맞춤형 AI 메모리' 전략 공개",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856758"
     },
     {
-      "title": "삼성 반도체, 스마트글래스 반입 제한 강화…“보안장치 마련 후 허용”",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855929"
+      "title": "'남편 생기면 못 하잖아요'…30대 여성, 혼자 나가 살더니",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366014"
     },
     {
-      "title": "건대입구 22년 지킨 '만남의 장소' 엔제리너스 문 닫았다",
-      "url": "https://n.news.naver.com/mnews/article/003/0014382493"
+      "title": "공정위, 고려아연 현장조사...영풍과 황산 계약갱신 거절 의혹",
+      "url": "https://n.news.naver.com/mnews/article/014/0005619580"
     },
     {
-      "title": "‘오너 3세’ 정경선, 입사 3년 만 현대해상 사장 선임",
-      "url": "https://n.news.naver.com/mnews/article/081/0003708786"
+      "title": "김성주 \"'수익' 코스피 팔아 마이너스 채권 사나? 소모적 논쟁 끝낼 때\"",
+      "url": "https://n.news.naver.com/mnews/article/047/0002539585"
     },
     {
-      "title": "삼성전자, AI 반도체 공략… SK하이닉스 맹추격",
-      "url": "https://n.news.naver.com/mnews/article/022/0004182779"
+      "title": "홈 뷰티 강자 에이피알, 미용 의료기기 시장 진출…5년간 1만 대 판매 목표",
+      "url": "https://n.news.naver.com/mnews/article/020/0003769910"
     },
     {
-      "title": "공정위, DL이앤씨 등 건설사 9곳 입찰 담합 현장조사 착수",
-      "url": "https://n.news.naver.com/mnews/article/020/0003769623"
+      "title": "강호동 농협중앙회장, 한국협동조합협의회 회장 취임",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856906"
     },
     {
-      "title": "코스피, 장 초반 2% 올라 '5100선' 회복⋯반도체株 강세",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083593"
+      "title": "김정관 산업장관, 美 관세 인상 가능성에 \"오해 풀어야\"",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549411"
     },
     {
-      "title": "우리금융, 생산적·포용금융 올해 목표 149% 달성",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855946"
+      "title": "이스타항공 \"中 공략해 매출 1.4조 달성\"",
+      "url": "https://n.news.naver.com/mnews/article/009/0005778275"
     },
     {
-      "title": "이소영 장관, 소상공인 송년의 밤 참석…\"지원 아끼지 않을 것\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016498472"
+      "title": "내년 표준주택 공시가 2.83% 상승… 보유세 가늠자 될까",
+      "url": "https://n.news.naver.com/mnews/article/005/0001891400"
     },
     {
-      "title": "“편의점 장보기 일상됐다”…GS25 신선특화 매출 1조 돌파",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692498"
+      "title": "인뱅 족쇄 ‘비대면 원칙’ 풀리나…국회서 목적규제 전환론",
+      "url": "https://n.news.naver.com/mnews/article/029/0003064574"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 734.17,
-      "change": 26.29,
-      "change_pct": 3.71
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09
+      "value": 23306.42,
+      "change": -2.33,
+      "change_pct": -0.01
     },
     "usdkrw": {
-      "value": 1326.83,
-      "change": 0.92,
-      "change_pct": 0.07
+      "value": 1340.29,
+      "change": 16.97,
+      "change_pct": 1.28
     }
   },
   "gold": {
-    "price_usd": 3712.6,
-    "price_krw": 4925989,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3713.3,
+    "price_krw": 4976898,
+    "change": 23.7,
+    "change_pct": 0.64
   },
-  "updated": "2026-12-14 18:20",
+  "updated": "2026-12-16 00:15",
   "error": null
 }
