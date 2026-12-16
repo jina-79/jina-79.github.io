@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "SK하이닉스 \"메모리가 곧 AI 성능\"…'맞춤형 AI 메모리' 전략 공개",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856758"
+      "title": "내년부터 모든 증권사에 유동성 규제…채무보증도 부채에 반영",
+      "url": "https://n.news.naver.com/mnews/article/003/0014387970"
     },
     {
-      "title": "'남편 생기면 못 하잖아요'…30대 여성, 혼자 나가 살더니",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366014"
+      "title": "양자컴퓨터에 뚫릴라…비트코인 보안 강화 움직임 확산[크립토 레이더]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857373"
     },
     {
-      "title": "공정위, 고려아연 현장조사...영풍과 황산 계약갱신 거절 의혹",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619580"
+      "title": "롯데·KAIST, 디자인센터 준공… 신유열 “글로벌 경쟁 우위 요소”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211948"
     },
     {
-      "title": "김성주 \"'수익' 코스피 팔아 마이너스 채권 사나? 소모적 논쟁 끝낼 때\"",
-      "url": "https://n.news.naver.com/mnews/article/047/0002539585"
+      "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366581"
     },
     {
-      "title": "홈 뷰티 강자 에이피알, 미용 의료기기 시장 진출…5년간 1만 대 판매 목표",
-      "url": "https://n.news.naver.com/mnews/article/020/0003769910"
+      "title": "'적자 탈출' 절박한 삼성전자 DX부문, 임원 600여명 연봉 동결",
+      "url": "https://n.news.naver.com/mnews/article/008/0005456146"
     },
     {
-      "title": "강호동 농협중앙회장, 한국협동조합협의회 회장 취임",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856906"
+      "title": "리튬배터리 화재 관련 위해정보 318건…지난해 넘어",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167078"
     },
     {
-      "title": "김정관 산업장관, 美 관세 인상 가능성에 \"오해 풀어야\"",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549411"
+      "title": "포스코홀딩스 회추위, 차기 회장 선임 절차 개시…장인화 회장 연임 도전",
+      "url": "https://n.news.naver.com/mnews/article/030/0003497751"
     },
     {
-      "title": "이스타항공 \"中 공략해 매출 1.4조 달성\"",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778275"
+      "title": "“첫 손님이었는데…” 인천공항이 보낸 마지막 인사, 조회수 125만회",
+      "url": "https://n.news.naver.com/mnews/article/021/0002840554"
     },
     {
-      "title": "내년 표준주택 공시가 2.83% 상승… 보유세 가늠자 될까",
-      "url": "https://n.news.naver.com/mnews/article/005/0001891400"
+      "title": "'2040 탈석탄' 간판은 그대로…1년 새 세 번 바뀐 폐지 일정",
+      "url": "https://n.news.naver.com/mnews/article/003/0014388159"
     },
     {
-      "title": "인뱅 족쇄 ‘비대면 원칙’ 풀리나…국회서 목적규제 전환론",
-      "url": "https://n.news.naver.com/mnews/article/029/0003064574"
+      "title": "내년 재정사업 평가 강화…성과 따라 예산 차등 감액",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426454"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
+      "value": 732.52,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "nasdaq": {
       "value": NaN,
       "change": NaN,
       "change_pct": NaN
     },
-    "nasdaq": {
-      "value": 23306.42,
-      "change": -2.33,
-      "change_pct": -0.01
-    },
     "usdkrw": {
-      "value": 1340.29,
-      "change": 16.97,
-      "change_pct": 1.28
+      "value": 1359.18,
+      "change": 35.94,
+      "change_pct": 2.72
     }
   },
   "gold": {
-    "price_usd": 3713.3,
-    "price_krw": 4976898,
-    "change": 23.7,
-    "change_pct": 0.64
+    "price_usd": 3681.2,
+    "price_krw": 5003413,
+    "change": -56.9,
+    "change_pct": -1.52
   },
-  "updated": "2026-12-16 00:15",
+  "updated": "2026-12-16 18:25",
   "error": null
 }
