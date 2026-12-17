@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "내년부터 모든 증권사에 유동성 규제…채무보증도 부채에 반영",
-      "url": "https://n.news.naver.com/mnews/article/003/0014387970"
+      "title": "오토노머스에이투지, 레벨4 자율주행 핵심 기능 43개 개발…안전성 평가체계 구축 참여",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857553"
     },
     {
-      "title": "양자컴퓨터에 뚫릴라…비트코인 보안 강화 움직임 확산[크립토 레이더]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857373"
+      "title": "블랙 매력 강조한 'AMG G 63 다크 나이트 에디션' 출시…3억2730만원",
+      "url": "https://n.news.naver.com/mnews/article/421/0009349754"
     },
     {
-      "title": "롯데·KAIST, 디자인센터 준공… 신유열 “글로벌 경쟁 우위 요소”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211948"
+      "title": "김정관, 美 러트닉 상무장관에 \"기존 관세합의 존중해야\"…대미투자 후속 협의",
+      "url": "https://n.news.naver.com/mnews/article/014/0005620589"
     },
     {
-      "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366581"
+      "title": "한은 노조, ‘본점 지방 이전’ 반대 집회",
+      "url": "https://n.news.naver.com/mnews/article/056/0012315031"
     },
     {
-      "title": "'적자 탈출' 절박한 삼성전자 DX부문, 임원 600여명 연봉 동결",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456146"
+      "title": "쌍용건설 시공 싱가포르 우드랜드 종합병원, ‘Green Frontiers Award 2026’ 수상",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212268"
     },
     {
-      "title": "리튬배터리 화재 관련 위해정보 318건…지난해 넘어",
-      "url": "https://n.news.naver.com/mnews/article/119/0003167078"
+      "title": "이마트, 광명·청주에 신규 점포 연이어 오픈…오프라인 경쟁력 강화",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857488"
     },
     {
-      "title": "포스코홀딩스 회추위, 차기 회장 선임 절차 개시…장인화 회장 연임 도전",
-      "url": "https://n.news.naver.com/mnews/article/030/0003497751"
+      "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
+      "url": "https://n.news.naver.com/mnews/article/003/0014388363"
     },
     {
-      "title": "“첫 손님이었는데…” 인천공항이 보낸 마지막 인사, 조회수 125만회",
-      "url": "https://n.news.naver.com/mnews/article/021/0002840554"
+      "title": "뉴욕증시, 반도체주 급등에 일제히 강세",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549884"
     },
     {
-      "title": "'2040 탈석탄' 간판은 그대로…1년 새 세 번 바뀐 폐지 일정",
-      "url": "https://n.news.naver.com/mnews/article/003/0014388159"
+      "title": "JW홀딩스, 美 AI 자율실험실 시스템 5년간 국내 유통",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167298"
     },
     {
-      "title": "내년 재정사업 평가 강화…성과 따라 예산 차등 감액",
-      "url": "https://n.news.naver.com/mnews/article/018/0006426454"
+      "title": "CJ온스타일, 자립준비청년 기획 상품 모바일 생방송 판매",
+      "url": "https://n.news.naver.com/mnews/article/001/0016502103"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5039.69,
+      "value": 5111.57,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 732.52,
+      "value": 736.28,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48
     },
     "usdkrw": {
-      "value": 1359.18,
-      "change": 35.94,
-      "change_pct": 2.72
+      "value": 1352.75,
+      "change": 11.86,
+      "change_pct": 0.88
     }
   },
   "gold": {
-    "price_usd": 3681.2,
-    "price_krw": 5003413,
-    "change": -56.9,
-    "change_pct": -1.52
+    "price_usd": 3687.3,
+    "price_krw": 4987995,
+    "change": -50.8,
+    "change_pct": -1.36
   },
-  "updated": "2026-12-16 18:25",
+  "updated": "2026-12-17 10:42",
   "error": null
 }
