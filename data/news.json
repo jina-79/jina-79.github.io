@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "오토노머스에이투지, 레벨4 자율주행 핵심 기능 43개 개발…안전성 평가체계 구축 참여",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857553"
+      "title": "[단독] 우리은행도 뚫렸다…직원 이름·행번·연락처 유출",
+      "url": "https://n.news.naver.com/mnews/article/011/0004693860"
     },
     {
-      "title": "블랙 매력 강조한 'AMG G 63 다크 나이트 에디션' 출시…3억2730만원",
-      "url": "https://n.news.naver.com/mnews/article/421/0009349754"
+      "title": "SK이노, 비톨과 인천석화 공동경영…\"장기적 사업 협력\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005456922"
     },
     {
-      "title": "김정관, 美 러트닉 상무장관에 \"기존 관세합의 존중해야\"…대미투자 후속 협의",
-      "url": "https://n.news.naver.com/mnews/article/014/0005620589"
+      "title": "공론화위 \"2040년 원전 비중 30~50%로\" 권고…확대에 무게",
+      "url": "https://n.news.naver.com/mnews/article/088/0001046410"
     },
     {
-      "title": "한은 노조, ‘본점 지방 이전’ 반대 집회",
-      "url": "https://n.news.naver.com/mnews/article/056/0012315031"
+      "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑",
+      "url": "https://n.news.naver.com/mnews/article/214/0001542973"
     },
     {
-      "title": "쌍용건설 시공 싱가포르 우드랜드 종합병원, ‘Green Frontiers Award 2026’ 수상",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212268"
+      "title": "129조원 굴릴 미래대응기금…첫 목표수익률 연 4.2%",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489639"
     },
     {
-      "title": "이마트, 광명·청주에 신규 점포 연이어 오픈…오프라인 경쟁력 강화",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857488"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000526133"
     },
     {
-      "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
-      "url": "https://n.news.naver.com/mnews/article/003/0014388363"
+      "title": "‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇, 다시 줍더니…",
+      "url": "https://n.news.naver.com/mnews/article/020/0003770567"
     },
     {
-      "title": "뉴욕증시, 반도체주 급등에 일제히 강세",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549884"
+      "title": "8억 아파트 맡기고 지방 이주하면 월 463만원…주택연금·임대수익 함께 받는다",
+      "url": "https://n.news.naver.com/mnews/article/022/0004183787"
     },
     {
-      "title": "JW홀딩스, 美 AI 자율실험실 시스템 5년간 국내 유통",
-      "url": "https://n.news.naver.com/mnews/article/119/0003167298"
+      "title": "올해 자사주 산 임원들 10명 중 7명 손실 봤다",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779463"
     },
     {
-      "title": "CJ온스타일, 자립준비청년 기획 상품 모바일 생방송 판매",
-      "url": "https://n.news.naver.com/mnews/article/001/0016502103"
+      "title": "권칠승, 한은 지방 이전 반발에 “정치적 언사로 압박…선 넘어”",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065039"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5111.57,
+      "value": 5153.66,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 736.28,
+      "value": 743.46,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48
+      "value": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14
     },
     "usdkrw": {
-      "value": 1352.75,
-      "change": 11.86,
-      "change_pct": 0.88
+      "value": 1335.98,
+      "change": -17.22,
+      "change_pct": -1.27
     }
   },
   "gold": {
-    "price_usd": 3687.3,
-    "price_krw": 4987995,
-    "change": -50.8,
-    "change_pct": -1.36
+    "price_usd": 3710.5,
+    "price_krw": 4957153,
+    "change": 71.7,
+    "change_pct": 1.97
   },
-  "updated": "2026-12-17 10:42",
+  "updated": "2026-12-18 09:11",
   "error": null
 }
