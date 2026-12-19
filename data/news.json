@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367479"
+      "title": "\"강남 아니고 공장지대에 293억?\" 비웃음 샀는데…800억 '잭팟' 터졌다",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276822"
     },
     {
-      "title": "대우건설, 3.2조 규모 '파푸아 LNG 프로젝트' 건설계약 체결",
-      "url": "https://n.news.naver.com/mnews/article/421/0009353058"
+      "title": "재초환 부담에 은마 30억 깨졌다",
+      "url": "https://n.news.naver.com/mnews/article/003/0014393908"
     },
     {
-      "title": "“메모리 없어서 못 판다”…마이크론 역대급 실적에 삼전닉스 기대감",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427649"
+      "title": "바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기[바이오사이언스]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508847"
     },
     {
-      "title": "서울서 전세 끼고 집 못 산다…‘갭투자 금지’ 내년 6월까지",
-      "url": "https://n.news.naver.com/mnews/article/016/0002739100"
+      "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
+      "url": "https://n.news.naver.com/mnews/article/009/0005780074"
     },
     {
-      "title": "외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457279"
+      "title": "[속보]나스닥 1.9%↑…마이크론 급락에도 모든 업종 상승",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427873"
     },
     {
-      "title": "블룸버그 “한은 세종 이전 일방 추진 땐 시장 신뢰 흔들릴 수도”",
-      "url": "https://n.news.naver.com/mnews/article/024/0000110425"
+      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+      "url": "https://n.news.naver.com/mnews/article/055/0001411706"
     },
     {
-      "title": "CJ올리브영 미국 법인장, 美 뷰티·패션 산업 혁신 50인 선정",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621441"
+      "title": "다시 수익성 정점 우려...'최대 실적' 마이크론 11% 폭락한 이유",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276769"
     },
     {
-      "title": "F&F, 테일러메이드 인수 포기...\"지분 매각 이익 1조\" 관측",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457407"
+      "title": "금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의",
+      "url": "https://n.news.naver.com/mnews/article/001/0016509359"
     },
     {
-      "title": "지난해 공공부문 부채 1900조원 돌파…GDP 70% 넘었다",
-      "url": "https://n.news.naver.com/mnews/article/003/0014391884"
+      "title": "美에선 PB 상품 팔고 日엔 대관람차… 휴게소, 관광 코스 됐다",
+      "url": "https://n.news.naver.com/mnews/article/020/0003770960"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/055/0001411358"
+      "url": "https://n.news.naver.com/mnews/article/057/0001983416"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 746.92,
+      "change": 3.46,
+      "change_pct": 0.47
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1338.8,
-      "change": -14.4,
-      "change_pct": -1.06
+      "value": 1347.0,
+      "change": 8.2,
+      "change_pct": 0.61
     }
   },
   "gold": {
-    "price_usd": 3675.1,
-    "price_krw": 4920224,
-    "change": -59.5,
-    "change_pct": -1.59
+    "price_usd": 3677.9,
+    "price_krw": 4954131,
+    "change": -56.7,
+    "change_pct": -1.52
   },
-  "updated": "2026-12-19 09:05",
+  "updated": "2026-12-20 08:43",
   "error": null
 }
