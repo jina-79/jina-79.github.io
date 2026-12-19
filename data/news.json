@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "[단독] 우리은행도 뚫렸다…직원 이름·행번·연락처 유출",
-      "url": "https://n.news.naver.com/mnews/article/011/0004693860"
+      "title": "위례과천선·CTX 민자철도사업 본격화…내년 상반기 우선협상",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367479"
     },
     {
-      "title": "SK이노, 비톨과 인천석화 공동경영…\"장기적 사업 협력\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456922"
+      "title": "대우건설, 3.2조 규모 '파푸아 LNG 프로젝트' 건설계약 체결",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353058"
     },
     {
-      "title": "공론화위 \"2040년 원전 비중 30~50%로\" 권고…확대에 무게",
-      "url": "https://n.news.naver.com/mnews/article/088/0001046410"
+      "title": "“메모리 없어서 못 판다”…마이크론 역대급 실적에 삼전닉스 기대감",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427649"
     },
     {
-      "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리‥나스닥 4.1%↑",
-      "url": "https://n.news.naver.com/mnews/article/214/0001542973"
+      "title": "서울서 전세 끼고 집 못 산다…‘갭투자 금지’ 내년 6월까지",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739100"
     },
     {
-      "title": "129조원 굴릴 미래대응기금…첫 목표수익률 연 4.2%",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489639"
+      "title": "외국인, 11월에만 K주식 20조 팔았다…올해 누적 260조",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457279"
+    },
+    {
+      "title": "블룸버그 “한은 세종 이전 일방 추진 땐 시장 신뢰 흔들릴 수도”",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110425"
+    },
+    {
+      "title": "CJ올리브영 미국 법인장, 美 뷰티·패션 산업 혁신 50인 선정",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621441"
+    },
+    {
+      "title": "F&F, 테일러메이드 인수 포기...\"지분 매각 이익 1조\" 관측",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457407"
+    },
+    {
+      "title": "지난해 공공부문 부채 1900조원 돌파…GDP 70% 넘었다",
+      "url": "https://n.news.naver.com/mnews/article/003/0014391884"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/437/0000526133"
-    },
-    {
-      "title": "‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇, 다시 줍더니…",
-      "url": "https://n.news.naver.com/mnews/article/020/0003770567"
-    },
-    {
-      "title": "8억 아파트 맡기고 지방 이주하면 월 463만원…주택연금·임대수익 함께 받는다",
-      "url": "https://n.news.naver.com/mnews/article/022/0004183787"
-    },
-    {
-      "title": "올해 자사주 산 임원들 10명 중 7명 손실 봤다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779463"
-    },
-    {
-      "title": "권칠승, 한은 지방 이전 반발에 “정치적 언사로 압박…선 넘어”",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065039"
+      "url": "https://n.news.naver.com/mnews/article/055/0001411358"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.66,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 743.46,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1335.98,
-      "change": -17.22,
-      "change_pct": -1.27
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3710.5,
-    "price_krw": 4957153,
-    "change": 71.7,
-    "change_pct": 1.97
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:11",
+  "updated": "2026-12-19 09:05",
   "error": null
 }
