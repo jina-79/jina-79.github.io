@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "\"강남 아니고 공장지대에 293억?\" 비웃음 샀는데…800억 '잭팟' 터졌다",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276822"
+      "title": "\"LG생활건강, 단기간 내 수익 개선 제한적일 듯\"-현대차",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457960"
     },
     {
-      "title": "재초환 부담에 은마 30억 깨졌다",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393908"
+      "title": "내년 1분기 전기요금 동결…4년 반째 연료비 조정단가 유지",
+      "url": "https://n.news.naver.com/mnews/article/057/0001983534"
     },
     {
-      "title": "바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기[바이오사이언스]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508847"
+      "title": "\"숨 쉬는 것 빼고 다 오른다\"…내년 실손보험료 8∼9% 오를 듯",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367693"
     },
     {
-      "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
-      "url": "https://n.news.naver.com/mnews/article/009/0005780074"
+      "title": "한수원, 해킹에 임직원 1만6993명 개인정보 유출…“원전 제어망 영향 없어”",
+      "url": "https://n.news.naver.com/mnews/article/030/0003498911"
     },
     {
-      "title": "[속보]나스닥 1.9%↑…마이크론 급락에도 모든 업종 상승",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427873"
+      "title": "[단독] 스타벅스 '서울 하늘' 사들인다…신동우 대표의 승부수",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367857"
     },
     {
-      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001411706"
+      "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
+      "url": "https://n.news.naver.com/mnews/article/138/0002252716"
     },
     {
-      "title": "다시 수익성 정점 우려...'최대 실적' 마이크론 11% 폭락한 이유",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276769"
+      "title": "60세 넘어 편의점 배달원으로…GS리테일 시니어 일자리 확대",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858877"
     },
     {
-      "title": "금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의",
-      "url": "https://n.news.naver.com/mnews/article/001/0016509359"
+      "title": "올리브영 눈치에 무신사 입점 고민?…K뷰티의 속앓이",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107409"
     },
     {
-      "title": "美에선 PB 상품 팔고 日엔 대관람차… 휴게소, 관광 코스 됐다",
-      "url": "https://n.news.naver.com/mnews/article/020/0003770960"
+      "title": "장위13-1·2구역 5971가구로 탈바꿈…세운5-5구역엔 49층 복합시설",
+      "url": "https://n.news.naver.com/mnews/article/011/0004694678"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/057/0001983416"
+      "title": "양양공항, 3년 7개월 만에 국제선 정기편 재개…상하이 주 2회 운항",
+      "url": "https://n.news.naver.com/mnews/article/629/0000563471"
     }
   ],
   "stocks": {
     "kospi": {
       "value": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
       "value": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1347.0,
-      "change": 8.2,
-      "change_pct": 0.61
+      "value": 1342.38,
+      "change": 3.58,
+      "change_pct": 0.27
     }
   },
   "gold": {
-    "price_usd": 3677.9,
-    "price_krw": 4954131,
-    "change": -56.7,
-    "change_pct": -1.52
+    "price_usd": 3687.1,
+    "price_krw": 4949489,
+    "change": 9.2,
+    "change_pct": 0.25
   },
-  "updated": "2026-12-20 08:43",
+  "updated": "2026-12-21 09:11",
   "error": null
 }
