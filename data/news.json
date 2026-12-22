@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"LG생활건강, 단기간 내 수익 개선 제한적일 듯\"-현대차",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457960"
+      "title": "밝기 140% 개선에 원가 절감까지…LGD, 97인치 OLED 공개",
+      "url": "https://n.news.naver.com/mnews/article/008/0005458614"
     },
     {
-      "title": "내년 1분기 전기요금 동결…4년 반째 연료비 조정단가 유지",
-      "url": "https://n.news.naver.com/mnews/article/057/0001983534"
+      "title": "SK바이오팜, 방사성의약품 임상 1상 본격화…첫 환자 투여",
+      "url": "https://n.news.naver.com/mnews/article/421/0009358253"
     },
     {
-      "title": "\"숨 쉬는 것 빼고 다 오른다\"…내년 실손보험료 8∼9% 오를 듯",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367693"
+      "title": "‘반도체 호황 더 간다’ 내년 성장률 3.9% 전망…양극화 경고등에 민생 전면 배치 [2027년 경제정책방향]",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574335"
     },
     {
-      "title": "한수원, 해킹에 임직원 1만6993명 개인정보 유출…“원전 제어망 영향 없어”",
-      "url": "https://n.news.naver.com/mnews/article/030/0003498911"
+      "title": "무신사, 생산 협력사 14곳 시상…내년 글로벌 소싱 협업 강화",
+      "url": "https://n.news.naver.com/mnews/article/011/0004694966"
     },
     {
-      "title": "[단독] 스타벅스 '서울 하늘' 사들인다…신동우 대표의 승부수",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367857"
+      "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망",
+      "url": "https://n.news.naver.com/mnews/article/001/0016511125"
     },
     {
-      "title": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252716"
+      "title": "교량 시공 기술력 통했다…GS건설·포스코이앤씨, 필리핀 대형 인프라 수주",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781074"
     },
     {
-      "title": "60세 넘어 편의점 배달원으로…GS리테일 시니어 일자리 확대",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858877"
+      "title": "자영업자 13.5만명 '코로나 빚' 감면…성실하게 빚 갚으면 이자 절반 환급",
+      "url": "https://n.news.naver.com/mnews/article/469/0000972909"
     },
     {
-      "title": "올리브영 눈치에 무신사 입점 고민?…K뷰티의 속앓이",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107409"
+      "title": "삼양그룹 수당재단, 성북구 저소득·가족돌봄 청소년에 1억5000만원 장학금 지원",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740116"
     },
     {
-      "title": "장위13-1·2구역 5971가구로 탈바꿈…세운5-5구역엔 49층 복합시설",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694678"
+      "title": "11.5조 투입, 일자리 239만개 만든다…국민역량계좌제도 신설 [2027년 경제정책방향]",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574336"
     },
     {
-      "title": "양양공항, 3년 7개월 만에 국제선 정기편 재개…상하이 주 2회 운항",
-      "url": "https://n.news.naver.com/mnews/article/629/0000563471"
+      "title": "과연 '내로남불'일까…한은에 대한 오해와 진실",
+      "url": "https://n.news.naver.com/mnews/article/079/0004222627"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5150.48,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5204.95,
+      "change": -85.39,
+      "change_pct": -1.61
     },
     "kosdaq": {
-      "value": 746.92,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 749.63,
+      "change": -9.56,
+      "change_pct": -1.26
     },
     "nasdaq": {
-      "value": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52
     },
     "usdkrw": {
-      "value": 1342.38,
-      "change": 3.58,
-      "change_pct": 0.27
+      "value": 1337.69,
+      "change": -4.71,
+      "change_pct": -0.35
     }
   },
   "gold": {
-    "price_usd": 3687.1,
-    "price_krw": 4949489,
-    "change": 9.2,
-    "change_pct": 0.25
+    "price_usd": 3633.0,
+    "price_krw": 4859827,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-21 09:11",
+  "updated": "2026-12-22 11:32",
   "error": null
 }
