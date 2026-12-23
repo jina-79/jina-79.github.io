@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "밝기 140% 개선에 원가 절감까지…LGD, 97인치 OLED 공개",
-      "url": "https://n.news.naver.com/mnews/article/008/0005458614"
+      "title": "\"65세에도 은퇴 안 한다\"…20대 취업자 15만명 줄었다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429261"
     },
     {
-      "title": "SK바이오팜, 방사성의약품 임상 1상 본격화…첫 환자 투여",
-      "url": "https://n.news.naver.com/mnews/article/421/0009358253"
+      "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
+      "url": "https://n.news.naver.com/mnews/article/001/0016515366"
     },
     {
-      "title": "‘반도체 호황 더 간다’ 내년 성장률 3.9% 전망…양극화 경고등에 민생 전면 배치 [2027년 경제정책방향]",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574335"
+      "title": "로또 1등 당첨금, 이제 계좌로 쏴준다…달라지는 복권 제도",
+      "url": "https://n.news.naver.com/mnews/article/437/0000526983"
     },
     {
-      "title": "무신사, 생산 협력사 14곳 시상…내년 글로벌 소싱 협업 강화",
-      "url": "https://n.news.naver.com/mnews/article/011/0004694966"
+      "title": "“배경처럼 스며드는 AI, 핵심은 신뢰”… 삼성 가전·폰, ‘생태계’로 승부",
+      "url": "https://n.news.naver.com/mnews/article/005/0001892817"
     },
     {
-      "title": "삼성전자, 내년 HBM 출하량 점유율 40%로 1위 전망",
-      "url": "https://n.news.naver.com/mnews/article/001/0016511125"
+      "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
+      "url": "https://n.news.naver.com/mnews/article/015/0005368712"
     },
     {
-      "title": "교량 시공 기술력 통했다…GS건설·포스코이앤씨, 필리핀 대형 인프라 수주",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781074"
+      "title": "현대차그룹, 연말 이웃사랑 성금 250억 원 전달…누적 4890억 원",
+      "url": "https://n.news.naver.com/mnews/article/057/0001983865"
     },
     {
-      "title": "자영업자 13.5만명 '코로나 빚' 감면…성실하게 빚 갚으면 이자 절반 환급",
-      "url": "https://n.news.naver.com/mnews/article/469/0000972909"
+      "title": "유럽 동급 전기 밴 3대 중 1대는 기아 PV5…누적 판매 7만대",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740650"
     },
     {
-      "title": "삼양그룹 수당재단, 성북구 저소득·가족돌봄 청소년에 1억5000만원 장학금 지원",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740116"
+      "title": "비트코인 4만5000달러선 붕괴… 한주간 ETF서 9억달러 순유출",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213167"
     },
     {
-      "title": "11.5조 투입, 일자리 239만개 만든다…국민역량계좌제도 신설 [2027년 경제정책방향]",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574336"
+      "title": "월 소득 1026만 원 맞벌이 신혼부부도 공공임대 입주…중산층까지 문턱 낮춘다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695377"
     },
     {
-      "title": "과연 '내로남불'일까…한은에 대한 오해와 진실",
-      "url": "https://n.news.naver.com/mnews/article/079/0004222627"
+      "title": "저신용자 '月 1만원 갚는 대출' 나온다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005368677"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5204.95,
-      "change": -85.39,
-      "change_pct": -1.61
+      "value": 5298.21,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 749.63,
-      "change": -9.56,
-      "change_pct": -1.26
+      "value": 745.9,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.69,
-      "change": -4.71,
-      "change_pct": -0.35
+      "value": 1334.98,
+      "change": 3.47,
+      "change_pct": 0.26
     }
   },
   "gold": {
-    "price_usd": 3633.0,
-    "price_krw": 4859827,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3620.1,
+    "price_krw": 4832761,
+    "change": -15.8,
+    "change_pct": -0.43
   },
-  "updated": "2026-12-22 11:32",
+  "updated": "2026-12-23 10:01",
   "error": null
 }
