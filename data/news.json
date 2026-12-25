@@ -1,38 +1,74 @@
 {
   "news": [
     {
-      "title": "네이버 경제 뉴스 보러가기",
-      "url": "https://news.naver.com/section/101"
+      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016519920"
+    },
+    {
+      "title": "자산 불평등 요인 94%는 부동산…청년층 내 집 보유 격차도 커져",
+      "url": "https://n.news.naver.com/mnews/article/056/0012319735"
+    },
+    {
+      "title": "국민연금, 주가 23% 빠진 뒤 국내주식 보유 기준 강화[마켓인]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430807"
+    },
+    {
+      "title": "금융위 금정국장, 행시 44회 이동훈…3기수 건너뛴 ‘파격 인사’",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066207"
+    },
+    {
+      "title": "SK하이닉스, 현금 '13.4조원' 쏜다...AI·반도체 펀드 출자",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277346"
+    },
+    {
+      "title": "예보 노조, 지방 이전 반발… “정치적 이해관계 배제돼야”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213945"
+    },
+    {
+      "title": "올해 3만호 착공…‘크리스마스 약속’ 지킨 오세훈",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782248"
+    },
+    {
+      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213960"
+    },
+    {
+      "title": "‘심야 갑질’ 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정",
+      "url": "https://n.news.naver.com/mnews/article/028/0002838478"
+    },
+    {
+      "title": "서울 집값 4주째 뚝뚝… 영등포·양천도 꺾였다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624478"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5250.87,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 742.28,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.78,
-      "change": 0.45,
-      "change_pct": 0.03
+      "value": 1332.99,
+      "change": -3.26,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3627.0,
-    "price_krw": 4848501,
-    "change": 19.7,
-    "change_pct": 0.55
+    "price_usd": 3646.7,
+    "price_krw": 4861014,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 10:09",
+  "updated": "2026-12-25 10:04",
   "error": null
 }
