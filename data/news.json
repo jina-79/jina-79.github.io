@@ -1,44 +1,44 @@
 {
   "news": [
     {
+      "title": "예보 노조, 세종 이전 놓고 공개토론회 요청",
+      "url": "https://n.news.naver.com/mnews/article/656/0000196640"
+    },
+    {
+      "title": "옷 팔던 무신사는 왜 올리브영에 도전장을 내밀었나 (영상)[미스터리경제]",
+      "url": "https://n.news.naver.com/mnews/article/629/0000565400"
+    },
+    {
       "title": "삭발에 1000명 집회까지…한은 세종 이전 뭐길래",
       "url": "https://n.news.naver.com/mnews/article/374/0000551387"
     },
     {
-      "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500731"
+      "title": "세 항공사가 날아도…멀기만 한 ‘제2의 아시아나’",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107602"
     },
     {
-      "title": "엔비디아·샌디스크의 통 큰 베팅…美 자사주 매입 신기록 전망",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624606"
+      "title": "내년 수도권 집값 ‘0.7% 하락 vs 3% 상승’…전셋값은 한목소리로 ‘상승’ 전망",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842632"
     },
     {
-      "title": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696638"
+      "title": "“나만 안 하면 바보 되나?” 올해 너도나도 주식판 뛰어든 개미들…계좌 열어보니 ‘참담’",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696746"
     },
     {
-      "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
-      "url": "https://n.news.naver.com/mnews/article/030/0003500847"
+      "title": "“병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110613"
     },
     {
-      "title": "‘세관신고 웹 해킹’ 관세청 “긴급대응팀 구성…재발 방지 집중”",
-      "url": "https://n.news.naver.com/mnews/article/005/0001893474"
+      "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
+      "url": "https://n.news.naver.com/mnews/article/001/0016521251"
     },
     {
-      "title": "“새해 실손보험료 또 9.2% 오른다”…해약 고민된다면 오늘부터 ‘이것’ 주목",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782659"
+      "title": "“지갑 꺼내기 무섭다”…겨울 간식 호떡·핫도그·고구마 가격 줄인상",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782952"
     },
     {
-      "title": "백화점 팝업, 캐릭터가 패션 추월",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369832"
-    },
-    {
-      "title": "현대차 60년, 모비스·로템 50년…정의선號 현대차그룹 그리는 넥스트 50년 [비즈360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741745"
-    },
-    {
-      "title": "“강남 집값은 지금이 바닥, 2년간 정체 후 반등할 것”…전망 나와, 왜?",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741730"
+      "title": "외국인 '팔자'에도 개미는 또 빚냈다…'빚투' 26조원 돌파",
+      "url": "https://n.news.naver.com/mnews/article/030/0003500892"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 09:54",
+  "updated": "2026-12-27 09:22",
   "error": null
 }
